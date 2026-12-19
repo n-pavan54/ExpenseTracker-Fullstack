@@ -1,0 +1,19 @@
+
+# Java / Spring Boot
+**/target/
+**/.classpath
+**/.project
+**/.settings/
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# Secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# IDE
+.vscode/
+.idea/
